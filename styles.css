@@ -1,0 +1,25 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Verdana, "Helvetica Neue", sans-serif; }
+h3{
+    background-color: darkgreen;
+    color: orangered;
+    text-align: center;
+}
+.REDbarnesra{
+    color:crimson;
+    font-weight: bold;
+    text-align: center;
+    font-variant: small-caps;
+    text-transform: uppercase;
+    font-size: 1.5em;
+}
+.BLACKbarnesra{
+    color: black;
+    font-weight: bold;
+    text-align: center;
+    font-variant: small-caps;
+    text-transform: uppercase;
+    font-size: 1.5em;
+}

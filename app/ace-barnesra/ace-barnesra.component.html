@@ -1,0 +1,20 @@
+<div class="container">
+    <mat-grid-list cols="3">
+      <mat-grid-tile>
+        <h2 [ngClass]="(barnesraSuit === 'Spades' || barnesraSuit === 'Clubs') ? 'BLACKbarnesra' : 'REDbarnesra'">{{ barnesraTitle }}</h2>
+      </mat-grid-tile>
+      <mat-grid-tile>
+        <div class="image-container">
+          <img src="{{barnesraImage}}" id="barnesraSuit" height="200" width="150">
+        </div>
+      </mat-grid-tile>
+      <mat-grid-tile>
+        <div class="button-container">
+            <button mat-stroked-button color="accent" (click)="barnesraRotate('barnesraSuit', barnesraDegree)">Click to Turn Card {{ barnesraDegree }}°</button><br>
+            <button mat-stroked-button color="accent" (click)="barnesraRotate('barnesraSuit', barnesraZero)">Click to Turn Card{{ barnesraZero }}°</button>
+        </div>
+      </mat-grid-tile>
+    </mat-grid-list>
+  </div>
+  
+  
